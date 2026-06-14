@@ -266,8 +266,21 @@ MAIWR 仿生全自主智能体架构的顶层设计具有明确的自主学习�
 
 ## 版权声明
 
+MAIWR 项目的名称、架构设计、文档、草稿、风险评估和相关材料归 GitHub 账户 `crazying-dev` 所有。未经书面许可，禁止复制、改名发布、商业使用、冒名署名或创建实质性复制的衍生项目。
+
 本文档与项目报告由豆包 AI 辅助撰写。设计思路归 GitHub 账户 `crazying-dev` 所有，继承人 GitHub 账户为 `Jack-Tyla`。
 
-禁止一切侵权行为。
+详细条款见：
 
->本文中所指草稿为[此 ./草稿.png](./草稿.png)
+- [LICENSE](./LICENSE)
+- [NOTICE.md](./NOTICE.md)
+- [AUTHORS.md](./AUTHORS.md)
+- [INHERITANCE-NOTE.md](./INHERITANCE-NOTE.md)
+
+## 原始资料
+
+本文档整理自原始草稿、ColorOS 便签源文件和 Word 文档版：
+
+- [草稿图片](./草稿.png)
+- [ColorOS 便签源文件](https://notes.coloros.com/s/05XygaAxjElZ_1)
+- [Word 文档版](./MAIWR项目官方文档.docx)
