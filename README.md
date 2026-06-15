@@ -1,6 +1,6 @@
 # MAIWR
 
-Make Artificial Intelligence With Reflex
+Make a Artificial Intelligence With Reflex
 
 MAIWR 是一套仿生全自主学习智能体架构。它尝试摆脱传统 AI 依赖静态训练、被动应答和单次任务执行的模式，转向一种由感知、记忆、动机、反射、回答、安全拦截共同驱动的长期自主进化系统。
 
